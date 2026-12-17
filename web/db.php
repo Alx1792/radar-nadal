@@ -2,7 +2,7 @@
 // Conexión a SQLite y creación de la tabla si no existe.
 function conectar(): PDO
 {
-    $ruta = getenv('DB_PATH') ?: '/datos/navidad.sqlite';
+    $ruta = getenv('DB_PATH') ?: '/dades/navidad.sqlite';
     $conexion = new PDO("sqlite:" . $ruta);
     $conexion->setAttribute(PDO::ATTR_ERRMODE, PDO::ERRMODE_EXCEPTION);
     $conexion->setAttribute(PDO::ATTR_DEFAULT_FETCH_MODE, PDO::FETCH_ASSOC);

@@ -3,8 +3,8 @@ FROM php:8.4-cli
 WORKDIR /app
 COPY web/ /app
 
-# Carpeta donde se montará el volumen radar-datos
-RUN mkdir -p /datos
+# Carpeta donde se montará el volumen radar-dades
+RUN mkdir -p /dades
 
 EXPOSE 8000
 
