@@ -1,7 +1,7 @@
 <?php
 require __DIR__ . '/db.php';
 
-const VERSION = '1.0';
+const VERSION = '2.0';
 
 const PERSONAJES = [
     'Papá Noel' => '🎅',
@@ -83,6 +83,7 @@ function e(string $s): string { return htmlspecialchars($s, ENT_QUOTES, 'UTF-8')
 <header>
     <h1>🎄 Radar de Navidad 🎄</h1>
     <p>Registra los avistamientos de los personajes más esperados</p>
+    <p class="version">Versión 2.0</p>
     <p id="cuenta"></p>
 </header>
 
